@@ -37,7 +37,7 @@ $ curl -L -s https://bit.ly/dbdeployer | bash
 Finally, there is a third-party service that installs any Go tool. The command to use it for dbdeployer is
 
 ```
-$ curl -sf https://gobinaries.com/datacharmer/dbdeployer | sh
+$ curl -sf https://gobinaries.com/dbdeployer/dbdeployer | sh
 ```
 
 Please see [gobinaries.com](https://gobinaries.com) for more info.

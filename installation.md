@@ -9,7 +9,7 @@ Get the one for your O.S. from [dbdeployer releases](https://github.com/dbdeploy
 
 For example:
 
-    $ VERSION=1.75.1
+    $ VERSION=1.75.2
     $ OS=linux
     $ origin=https://github.com/dbdeployer/dbdeployer/releases/download/v$VERSION
     $ wget $origin/dbdeployer-$VERSION.$OS.tar.gz
@@ -19,13 +19,13 @@ For example:
 
 ## Installation via script
 
-![installation](https://raw.githubusercontent.com/datacharmer/dbdeployer/master/docs/dbdeployer-installation.gif)
+![installation](https://raw.githubusercontent.com/dbdeployer/dbdeployer/master/docs/dbdeployer-installation.gif)
 
-You can download the [installation script](https://raw.githubusercontent.com/datacharmer/dbdeployer/master/scripts/dbdeployer-install.sh), and run it in your computer.
+You can download the [installation script](https://raw.githubusercontent.com/dbdeployer/dbdeployer/master/scripts/dbdeployer-install.sh), and run it in your computer.
 The script will find the latest version, download the corresponding binaries, check the SHA256 checksum, and - if given privileges - copy the executable to a directory within `$PATH`.
 
 ```
-$ curl -s https://raw.githubusercontent.com/datacharmer/dbdeployer/master/scripts/dbdeployer-install.sh | bash
+$ curl -s https://raw.githubusercontent.com/dbdeployer/dbdeployer/master/scripts/dbdeployer-install.sh | bash
 ```
 
 A shortcut is available via the bit.ly service:

@@ -34,12 +34,55 @@ fi
 ```
 
     $ dbdeployer info version -h
-    # ERROR running dbdeployer info version -h: exec: "dbdeployer": executable file not found in $PATH
+    Displays the latest version available for deployment.
+    If a short version is indicated (such as 5.7, or 8.0), only the versions belonging to that short
+    version are searched.
+    If "all" is indicated after the short version, displays all versions belonging to that short version.
+    
+    Usage:
+      dbdeployer info version [short-version|all] [all] [flags]
+    
+    Examples:
+    
+        # Shows the latest version available
+        $ dbdeployer info version
+        8.0.16
+    
+        # shows the latest version belonging to 5.7
+        $ dbdeployer info version 5.7
+        5.7.26
+    
+        # shows the latest version for every short version
+        $ dbdeployer info version all
+        5.0.96 5.1.73 5.5.53 5.6.41 5.7.26 8.0.16
+    
+        # shows all the versions for a given short version
+        $ dbdeployer info version 8.0 all
+        8.0.11 8.0.12 8.0.13 8.0.14 8.0.15 8.0.16
+    
+    
+    Flags:
+      -h, --help   help for version
+    
+    
 
 Similarly to `versions`, the `defaults` subcommand allows us to get dbdeployer metadata in a way that can be used in scripts
 
     $ dbdeployer info defaults -h
-    # ERROR running dbdeployer info defaults -h: exec: "dbdeployer": executable file not found in $PATH
+    Displays one field of the defaults.
+    
+    Usage:
+      dbdeployer info defaults field-name [flags]
+    
+    Examples:
+    
+    	$ dbdeployer info defaults master-slave-base-port 
+    
+    
+    Flags:
+      -h, --help   help for defaults
+    
+    
 
 For example
 

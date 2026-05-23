@@ -4,7 +4,28 @@
 The sandboxes can also be deleted, either one by one or all at once:
 
     $ dbdeployer delete -h 
-    # ERROR running dbdeployer delete -h : exec: "dbdeployer": executable file not found in $PATH
+    Halts the sandbox (and its depending sandboxes, if any), and removes it.
+    Warning: this command is irreversible!
+    
+    Usage:
+      dbdeployer delete sandbox_name (or "ALL") [flags]
+    
+    Aliases:
+      delete, remove, destroy
+    
+    Examples:
+    
+    	$ dbdeployer delete msb_8_0_4
+    	$ dbdeployer delete rsandbox_5_7_21
+    
+    Flags:
+          --concurrent     Runs multiple deletion tasks concurrently.
+          --confirm        Requires confirmation.
+      -h, --help           help for delete
+          --skip-confirm   Skips confirmation with multiple deletions.
+          --use-stop       Use 'stop' instead of 'send_kill destroy' to halt the database servers
+    
+    
 
 You can lock one or more sandboxes to prevent deletion. Use this command to make the sandbox non-deletable.
 

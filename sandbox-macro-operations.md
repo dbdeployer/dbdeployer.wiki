@@ -4,7 +4,48 @@
 You can run a command in several sandboxes at once, using the `global` command, which propagates your command to all the installed sandboxes.
 
     $ dbdeployer global -h 
-    # ERROR running dbdeployer global -h : exec: "dbdeployer": executable file not found in $PATH
+    This command can propagate the given action through all sandboxes.
+    
+    Usage:
+      dbdeployer global [command]
+    
+    Examples:
+    
+    	$ dbdeployer global use "select version()"
+    	$ dbdeployer global status
+    	$ dbdeployer global stop --version=5.7.27
+    	$ dbdeployer global stop --short-version=8.0
+    	$ dbdeployer global stop --short-version='!8.0' # or --short-version=no-8.0
+    	$ dbdeployer global status --port-range=5000-8099
+    	$ dbdeployer global start --flavor=percona
+    	$ dbdeployer global start --flavor='!percona' --type=single
+    	$ dbdeployer global metadata version --flavor='!percona' --type=single
+    	
+    
+    Available Commands:
+      exec             Runs a command in all sandboxes
+      metadata         Runs a metadata query in all sandboxes
+      restart          Restarts all sandboxes
+      start            Starts all sandboxes
+      status           Shows the status in all sandboxes
+      stop             Stops all sandboxes
+      test             Tests all sandboxes
+      test-replication Tests replication in all sandboxes
+      use              Runs a query in all sandboxes
+    
+    Flags:
+          --dry-run                Show what would be executed, without doing it
+          --flavor string          Runs command only in sandboxes of the given flavor
+      -h, --help                   help for global
+          --name string            Runs command only in sandboxes of the given name
+          --port string            Runs commands only in sandboxes containing the given port
+          --port-range string      Runs command only in sandboxes containing a port in the given range
+          --short-version string   Runs command only in sandboxes of the given short version
+          --type string            Runs command only in sandboxes of the given type
+          --verbose                Show what is matched when filters are used
+          --version string         Runs command only in sandboxes of the given version
+    
+    
 
 Using `global`, you can see the status, start, stop, restart, test all sandboxes, or run SQL and metadata queries.
 

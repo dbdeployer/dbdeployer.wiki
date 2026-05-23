@@ -4,7 +4,16 @@
 You can set a default sandbox using the command `dbdeployer admin set-default sandbox_name`
 
     $ dbdeployer admin set-default -h
-    # ERROR running dbdeployer admin set-default -h: exec: "dbdeployer": executable file not found in $PATH
+    Sets a given sandbox as default, so that it can be used with $SANDBOX_HOME/default
+    
+    Usage:
+      dbdeployer admin set-default sandbox_name [flags]
+    
+    Flags:
+          --default-sandbox-executable string   Name of the executable to run commands in the default sandbox (default "default")
+      -h, --help                                help for set-default
+    
+    
 
 
 For example:

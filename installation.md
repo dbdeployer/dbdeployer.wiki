@@ -9,7 +9,7 @@ Get the one for your O.S. from [dbdeployer releases](https://github.com/dbdeploy
 
 For example:
 
-    $ VERSION=1.75.2
+    $ VERSION=1.76.0
     $ OS=linux
     $ origin=https://github.com/dbdeployer/dbdeployer/releases/download/v$VERSION
     $ wget $origin/dbdeployer-$VERSION.$OS.tar.gz

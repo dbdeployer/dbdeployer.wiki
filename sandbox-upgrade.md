@@ -4,7 +4,22 @@
 dbdeployer 1.10.0 introduces upgrades:
 
     $ dbdeployer admin upgrade -h
-    # ERROR running dbdeployer admin upgrade -h: exec: "dbdeployer": executable file not found in $PATH
+    Upgrades a sandbox to a newer version.
+    The sandbox with the new version must exist already.
+    The data directory of the old sandbox will be moved to the new one.
+    
+    Usage:
+      dbdeployer admin upgrade sandbox_name newer_sandbox [flags]
+    
+    Examples:
+    dbdeployer admin upgrade msb_8_0_11 msb_8_0_12
+    
+    Flags:
+          --dry-run   Shows upgrade operations, but don't execute them
+      -h, --help      help for upgrade
+          --verbose   Shows upgrade operations
+    
+    
 
 To perform an upgrade, the following conditions must be met:
 

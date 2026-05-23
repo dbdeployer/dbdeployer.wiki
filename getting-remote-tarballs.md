@@ -156,9 +156,51 @@ Size:          1.1 GB
 ```
 
     $ dbdeployer downloads get --help
-    # ERROR running dbdeployer downloads get --help: exec: "dbdeployer": executable file not found in $PATH
+    Downloads a remote tarball
+    
+    Usage:
+      dbdeployer downloads get tarball_name [options] [flags]
+    
+    Flags:
+          --delete-after-unpack      Delete the tarball after successful unpack
+          --dry-run                  Show unpack operations, but do not run them
+      -h, --help                     help for get
+          --overwrite                Overwrite the destination directory if already exists
+          --prefix string            Prefix for the final expanded directory
+          --progress-step int        Progress interval (default 10485760)
+          --quiet                    Do not show download progress
+          --retries-on-failure int   How many times retry a download if a failure occurs on first try
+          --shell                    Unpack a shell tarball into the corresponding server directory
+          --target-server string     Uses a different server to unpack a shell tarball
+          --unpack                   Unpack after downloading
+          --unpack-version string    which version is contained in the tarball
+          --verbosity int            Level of verbosity during unpack (0=none, 2=maximum) (default 1)
+    
+    
     $ dbdeployer downloads get-by-flavor --help
-    # ERROR running dbdeployer downloads get-by-flavor --help: exec: "dbdeployer": executable file not found in $PATH
+    Manages remote tarballs
+    
+    Usage:
+      dbdeployer downloads [command]
+    
+    Available Commands:
+      add            Adds a tarball to the list
+      add-remote     Adds a tarball to the list, by searching MySQL downloads site 
+      add-url        Adds a URL containing a tarball to the list of tarballs
+      export         Exports the list of tarballs to a file
+      get            Downloads a remote tarball
+      get-by-version Downloads a remote tarball
+      get-unpack     Downloads and unpacks a remote tarball
+      import         Imports the list of tarballs from a file or URL
+      list           list remote tarballs
+      reset          Reset the custom list of tarballs and resume the defaults
+      show           Downloads a remote tarball
+      tree           Display a tree by version of remote tarballs
+    
+    Flags:
+      -h, --help   help for downloads
+    
+    
 
 
 ## Customizing the tarball list

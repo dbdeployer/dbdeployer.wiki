@@ -113,6 +113,16 @@ start slave
 ```
 
     $ dbdeployer import single --help
-    # ERROR running dbdeployer import single --help: exec: "dbdeployer": executable file not found in $PATH
+    Imports an existing (local or remote) server into a sandbox,
+    so that it can be used with the usual sandbox scripts.
+    Requires host, port, user, password.
+    
+    Usage:
+      dbdeployer import single host port user password [flags]
+    
+    Flags:
+      -h, --help   help for single
+    
+    
 
 
